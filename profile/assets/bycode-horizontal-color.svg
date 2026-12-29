@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 256" width="820" height="256" role="img" aria-labelledby="title">
+  <title id="title">Bycode Software — Horizontal Logo (Color)</title>
+  <g id="symbol" transform="translate(30, 26) scale(0.8)">
+    <path fill="#0F172A" fill-rule="evenodd"
+          d="M 72 16 H 184 A 56 56 0 0 1 240 72 V 184 A 56 56 0 0 1 184 240 H 72 A 56 56 0 0 1 16 184 V 72 A 56 56 0 0 1 72 16 Z
+             M 79 54 A 15 15 0 0 1 94 69 V 89.6 A 60 60 0 0 1 169.4 98.6 L 148.2 119.8 A 30 30 0 1 0 148.2 162.2 L 169.4 183.4 A 60 60 0 0 1 64 141 V 69 A 15 15 0 0 1 79 54 Z"/>
+    <circle fill="#4F46E5" cx="179" cy="141" r="14"/>
+  </g>
+  <g id="wordmark" fill="#0F172A" transform="translate(264, 0)">
+    <path fill-rule="evenodd" d="M 0 72 H 38 A 26 26 0 0 1 38 124 H 0 Z M 16 86 H 35 A 12 12 0 0 1 35 110 H 16 Z"/>
+    <path fill-rule="evenodd" d="M 0 118 H 43 A 27 27 0 0 1 43 172 H 0 Z M 16 132 H 40 A 13 13 0 0 1 40 158 H 16 Z"/>
+    <path d="M 80 102 H 97 L 116 150 L 135 102 H 152 L 114 198 H 97 L 107 172 Z"/>
+    <path d="M 224.2 110.8 A 37 37 0 1 0 224.2 163.2 L 212.8 151.8 A 21 21 0 1 1 212.8 122.2 Z"/>
+    <path fill-rule="evenodd" d="M 278 100 A 37 37 0 1 1 277.99 100 Z M 278 116 A 21 21 0 1 0 278.01 116 Z"/>
+    <path fill-rule="evenodd" d="M 364 100 A 37 37 0 1 1 363.99 100 Z M 364 116 A 21 21 0 1 0 364.01 116 Z"/>
+    <rect x="385" y="72" width="16" height="100"/>
+    <path fill-rule="evenodd" d="M 492.4 143.5 A 37 37 0 1 0 482.2 163.2 L 470.8 151.8 A 21 21 0 0 1 436.2 143.5 Z M 436.2 130.5 A 21 21 0 0 1 475.8 130.5 Z"/>
+  </g>
+</svg>
